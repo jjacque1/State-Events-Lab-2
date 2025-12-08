@@ -3,7 +3,7 @@ import { CharacterCounterProps, TextStats } from "../../types";
 import { TextInput } from "../TextInput/TextInput";
 import { StatsDisplay } from "../StatsDisplay/StatsDisplay";
 
-const wordPerMinute = 200;
+const wordPerMinute = 50;
 
 export const CharacterCounter: React.FC<CharacterCounterProps> = ({
   minWords,
