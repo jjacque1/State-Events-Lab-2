@@ -22,7 +22,7 @@ Project: State & Events
 
    -Choose a reading speed (200 words per minute.)
 
-  - make the time format 0:00, hour:minutes with and extra "0" if single digit
+  - make the time format 0:00, hour:minutes with and extra "0" using .padStart() if single digit
 
 4. Implementing StatsDisplay component UI and logic
 5. Create character count logic
@@ -33,6 +33,8 @@ Project: State & Events
 
 https://www.w3schools.com/jsref/jsref_string_padstart.asp
 
+https://ps-lms.vercel.app/curriculum/se/415/lesson-5
 
+https://ps-lms.vercel.app/curriculum/se/415/lesson-4
 
 https://www.google.com/search?q=%2F+s%2B%2F+regex&oq=%2F%5Cs%2B%2F+&gs_lcrp=EgZjaHJvbWUqBwgBEAAYgAQyBggAEEUYOTIHCAEQABiABDIKCAIQABgKGBYYHjIICAMQABgWGB4yCAgEEAAYFhgeMggIBRAAGBYYHjIICAYQABgWGB4yCAgHEAAYFhgeMggICBAAGBYYHjIKCAkQABgKGBYYHtIBCTQ0NThqMGoxNagCCLACAfEFeKZscCRPMfnxBXimbHAkTzH5&sourceid=chrome&ie=UTF-8
